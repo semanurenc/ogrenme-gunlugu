@@ -6,3 +6,4 @@ Bu depoda derslerim ve projelerim sırasında öğrendiğim yeni konuları, kend
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | QGIS ile Buffer Analizi | [Notu oku](qgis/buffer-analizi.md) |
