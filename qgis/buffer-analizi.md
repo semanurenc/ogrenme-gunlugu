@@ -2,11 +2,12 @@
 
 ## Nerede karşılaştım?
 
-CBS dersinde Sakarya'daki mahallelerin hastanelere erişilebilirliğini inceleyen projemi hazırlarken buffer analiziyle karşılaştım.
+Coğrafi Bilgi Sistemleri dersinde Sakarya'daki mahallelerin hastanelere uzaklığını inceleyen projemi hazırlarken buffer analiziyle karşılaştım.
+
 
 ## Ne öğrendim?
 
-Buffer analizinin belirli bir konumun çevresinde, seçilen mesafeye göre tampon bölge oluşturduğunu öğrendim. Projemde hastanelerin çevresinde 500, 1000 ve 2000 metrelik bölgeler oluşturdum.
+Buffer analizinin belirli bir mesafede tampon bölge oluşturmak için kullanıldığını öğrendim. Projemde hastanelerin etrafında 500, 1000 ve 2000 metrelik tampon bölgeler oluşturdum. Böylece hastanelere yakın olan alanları haritada görebildim.
 
 Mesafeleri metre cinsinden hesaplayabilmek için uygun koordinat sistemini kullandım. Birbiriyle çakışan bölgeleri birleştirmek için Dissolve seçeneğini işaretledim.
 
